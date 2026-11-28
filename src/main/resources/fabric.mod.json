@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "treesmelt",
+  "version": "${version}",
+  "name": "TreeSmelt",
+  "description": "Crouch + break a log to fell the whole tree (leaves stay). Furnaces smelt 10x faster.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.treesmelt.TreeSmeltMod"]
+  },
+  "mixins": ["treesmelt.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

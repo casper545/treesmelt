@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.treesmelt.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["FurnaceMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
